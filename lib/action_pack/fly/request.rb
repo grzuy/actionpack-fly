@@ -8,7 +8,7 @@ module ActionPack
       private
 
       def remote_ip_fly
-        @env["HTTP_FLY_CLIENT_IP"]
+        @env["Fly-Client-IP"]
       end
     end
   end
